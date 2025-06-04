@@ -25,7 +25,7 @@ import axios from '../../utils/axiosInstance';
 import ToastMsg from '../../components/ToastMsg';
 
 const THEAD_ITEMS = [
-  'Run Number',
+  'Run Number toto',
   'Workflow Name',
   'Status',
   'Creation Date',
